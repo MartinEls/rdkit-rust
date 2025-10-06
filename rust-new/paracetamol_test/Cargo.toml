@@ -1,0 +1,9 @@
+[package]
+name = "paracetamol_test"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+smiles_parser = { path = "../smiles_parser" }
