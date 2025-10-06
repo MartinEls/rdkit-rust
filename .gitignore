@@ -1,3 +1,7 @@
+.gitignore
+GEMINI.md
+rust-new/smiles_parser/target/*
+
 /Code/docs/
 /Code/JavaWrappers/**/*.jar
 /Code/JavaWrappers/gmwrapper/src/*
